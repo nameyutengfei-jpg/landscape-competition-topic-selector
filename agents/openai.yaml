@@ -1,0 +1,4 @@
+interface:
+  display_name: "景观规划竞赛选题"
+  short_description: "为学生景观、规划与城市设计竞赛生成创意选题方向"
+  default_prompt: "Use $landscape-competition-topic-selector to generate creative topic directions for a student landscape or planning competition."
